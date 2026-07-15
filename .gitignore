@@ -1,0 +1,15 @@
+# Backend
+backend/.gradle/
+backend/build/
+backend/.idea/
+backend/*.iml
+backend/out/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Comuns
+.env
+.DS_Store
+*.log

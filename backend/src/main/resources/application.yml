@@ -1,0 +1,29 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: jobmatch-ai-backend
+  servlet:
+    multipart:
+      max-file-size: 8MB
+      max-request-size: 8MB
+
+jobmatch:
+  cors:
+    allowed-origins: ${FRONTEND_ORIGIN:http://localhost:5173}
+  adzuna:
+    base-url: https://api.adzuna.com/v1/api
+    app-id: ${ADZUNA_APP_ID:}
+    app-key: ${ADZUNA_APP_KEY:}
+    country: br
+  apibr:
+    base-url: https://apibr.com/api/vagas.json
+  gemini:
+    base-url: https://generativelanguage.googleapis.com/v1beta
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-flash-lite-latest}
+
+logging:
+  level:
+    com.jobmatch: INFO

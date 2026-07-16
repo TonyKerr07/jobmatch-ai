@@ -31,7 +31,7 @@ ResumeProfile (perfil extraído do currículo)
             │
             ▼
       JobAggregationService ──┬──► Adzuna API (mercado amplo, BR)
-                               └──► ApiBR Vagas Aggregator (dev, BR)
+                              └──► ApiBR Vagas Aggregator (dev, BR)
             │
             ▼
       Job (vaga individual, deduplicada por applyUrl)
@@ -149,7 +149,7 @@ Backend e frontend foram deployados como serviços independentes, cada um no seu
   campos ausentes), mas vale conferir o formato atual em `apibr.com/ui/vagas` antes de
   depender 100% dele em produção.
 
----0000
+---
 
 ## 👨‍💻 Autor
 
